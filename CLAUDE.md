@@ -30,5 +30,13 @@ See `~/.claude/personal-repo-rules.md` (imported above) for the full convention.
 
 Current docs:
 
+- [Plan — Robbie's experiment plan; read-only for agents, never edit it](plan.md) — MVP
+  (iterated PD), environment ablations, thinking-budget ablations, open questions
 - [Research questions — read before designing any experiment](docs/research-questions.md) —
   Robbie's original motivating questions (prosociality, in-group bias, monitor collusion)
+- [Prior art: multi-agent prosociality — read before designing cooperation / costly-helping /
+  in-group evals](docs/prior-art-multi-agent-prosociality.md) — lit review with arXiv IDs, LW
+  posts, confounds, open gaps
+- [Trainingy eval design — read before making an eval look like an RL episode](docs/trainingy-eval-design.md)
+  — verbatim RL prompt templates (incl. OLMo 3's exact RL system prompts), open models with public
+  RL data, cue evidence, 2x2 design
